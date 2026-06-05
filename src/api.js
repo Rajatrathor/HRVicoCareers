@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_BASE = "https://test.hrvico.com/back/api";
+const API_BASE = "https://app.hrvico.com/back/api";
 
 const api = axios.create({
   baseURL: API_BASE,
